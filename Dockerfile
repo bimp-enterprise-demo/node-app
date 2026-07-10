@@ -6,7 +6,7 @@
 
 ARG NODE_VERSION=21.6.2
 
-FROM node:${NODE_VERSION}-alpine
+FROM docker.io/library/node:25.9.0-alpine3.24
 
 # Use production node environment by default.
 ENV NODE_ENV production
